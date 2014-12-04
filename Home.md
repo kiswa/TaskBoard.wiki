@@ -1,10 +1,24 @@
-#Welcome to the TaskBoard wiki!
+# Welcome to the TaskBoard wiki!
 
-Just a few notes:
+## Just a few notes:
 
- * Please make all pull requests against the `dev` branch
+ * All pull requests must be made against the `dev` branch
  * Complete documentation is available at http://taskboard.matthewross.me/docs/
- * In fact, more information about TaskBoard use in general is available at http://taskboard.matthewross.me/
+ * In fact, more information about TaskBoard in general is available at http://taskboard.matthewross.me/
  * If you find an issue with the docs, its repo is at https://github.com/kiswa/taskboard.matthewross.me/
 
-I have also created [a subreddit](https://reddit.com/r/TaskBoard/) for discussion about TaskBoard including a sticky post that is [a roadmap](https://www.reddit.com/r/TaskBoard/comments/2k4z1z/taskboard_roadmap/) for planned features in TaskBoard. Please join us there!
+I have also created [a subreddit](https://reddit.com/r/TaskBoard/) for discussion about TaskBoard. Please join us there!
+
+## Versioning
+
+To clarify for myself and others, here is the versioning scheme used by Taskboard as of version v0.3.0 (for versions prior, it was basically just make it up as I went along):
+
+Versions are defined in three parts; major, minor and revision. For example, v0.3.0 is Major 0, Minor 3, Revision 0.
+
+Major version numbers change in two cases:
+ * v1.0.0 is when I feel TaskBoard is *Production Ready*
+ * When changes are made that add significant new features or break some form of compatibility with previous versions (e.g. requiring a new database)
+
+Minor version numbers change when a chosen set of changes are ready for use. The changes are issues reported by users or added by myself for tracking planned features.
+
+Revision version numbers change when a bug is reported that needs to be fixed before another minor version is released.
