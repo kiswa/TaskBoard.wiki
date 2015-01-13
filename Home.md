@@ -1,3 +1,5 @@
+# NOTICE: Development delayed temporarily. See [this post for details](https://www.reddit.com/r/TaskBoard/comments/2s9ztn/development_slowed/).
+
 # Welcome to the TaskBoard wiki!
 
 ## Just a few notes:
