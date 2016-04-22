@@ -15,6 +15,13 @@ There will be a conversion script to allow users of `v0.3.1` to update to the ne
    * RedBeanPHP 4 has improved and changed as well
    * Bootstrap wasn't really needed (its use very is limited for the amount of CSS)
      * I am using Bourbon SCSS mixins and the Neat grid system instead (this reduces overall CSS output noticeably)
+ * There is no task runner for automating work
+   * The re-write effort includes the use of Gulp, npm, and Composer to manage dependencies and run tasks
+     * This allows for a completely ready-to-use release package for each version from `v1.0.0` onward
+
+## Limitations
+
+The new versions of PHP dependencies in use no longer support PHP prior to 5.5. Currently, the plan for the re-write is to officially support PHP 5.5 and 5.6 on Apache 2.4. PHP 7 support is planned, but not fully vetted at this point.
 
 ## Plans
 
