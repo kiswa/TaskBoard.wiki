@@ -25,7 +25,7 @@ The new versions of PHP dependencies in use no longer support PHP prior to 5.5. 
 
 ## Plans
 
-The first phase is to completely rework the API. This includes separating logic and data into controllers and models. The currently planned API endpoints are available [here in the new branch](https://github.com/kiswa/TaskBoard/blob/re-write/src/api/index.php).
+The first phase is to completely re-write the API. This includes separating logic and data into controllers and models. The currently planned API endpoints are available [here in the new branch](https://github.com/kiswa/TaskBoard/blob/re-write/src/api/index.php).
 
 Once this is completed (including unit tests), the front-end work begins. This is another complete re-write - in TypeScript  and using Angular 2 as the framework.
 
