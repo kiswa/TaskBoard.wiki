@@ -33,4 +33,4 @@ The amount of API calls will be noticeably reduced, as well as the ability to ma
 
 Many of the existing issues get included in this effort, and any remaining will be closed in preparation for new issues relating solely to `v1.0.0` and later.
 
-The overall look and feel of TaskBoard stays basically the same. Some changes are to be expected as the Bootstrap framework is no longer in use. There is also a [new color scheme](https://coolors.co/app/4f6d7a-1d7faf-e6e6e6-c0d6df-dbe9ee), though it may change before work is complete.
+The overall look and feel of TaskBoard stays basically the same. Some changes are to be expected as the Bootstrap framework is no longer in use. There is also a [new color scheme](https://coolors.co/app/24343a-1d7faf-e6e6e6-c0d6df-dbe9ee), though it may change before work is complete.
