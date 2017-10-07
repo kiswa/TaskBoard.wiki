@@ -21,13 +21,13 @@ There will be a conversion script to allow users of `v0.3.1` to update to the ne
 
 ## Limitations
 
-The new versions of PHP dependencies in use no longer support PHP prior to 5.5. Currently, the plan for the re-write is to officially support PHP 5.5 and 5.6 on Apache 2.4. PHP 7 support is planned, but not fully vetted at this point.
+The new versions of PHP dependencies in use no longer support version of PHP that are EOL (<5.6). Currently, the  re-write officially supports PHP 5.6, 7.0, and 7.1 on Apache 2.4.
 
 ## Plans
 
 The first phase is to completely re-write the API. This includes separating logic and data into controllers and models. The currently planned API endpoints are available [here in the new branch](https://github.com/kiswa/TaskBoard/blob/re-write/src/api/index.php).
 
-Once this is completed (including unit tests), the front-end work begins. This is another complete re-write - in TypeScript  and using Angular 2 as the framework.
+Once this is completed (including unit tests), the front-end work begins. This is another complete re-write - in TypeScript and using Angular (as opposed to AngularJS) as the framework.
 
 The amount of API calls will be noticeably reduced, as well as the ability to make fine-grained updates so having the page scroll randomly is no longer an issue.
 
