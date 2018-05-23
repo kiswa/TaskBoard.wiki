@@ -21,7 +21,7 @@ There will be a conversion script to allow users of `v0.3.1` to update to the ne
 
 ## Limitations
 
-The new versions of PHP dependencies in use no longer support version of PHP that are EOL (<5.6). Currently, the  re-write officially supports PHP 5.6, 7.0, and 7.1 on Apache 2.4.
+The new versions of PHP dependencies in use no longer support version of PHP that are EOL (<5.6). Currently, the  re-write officially supports PHP 7.0, 7.1, and 7.2 on Apache 2.4.
 
 ## Plans
 
