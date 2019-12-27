@@ -24,7 +24,7 @@ Below that, you will see lines beginning with `<option value=`. Add a new line w
 
 ## Step Four
 
-Make sure all the strings are translated, and the UI updates appropriately after you run `gulp` to build your changes.
+Make sure all the strings are translated, and the UI updates appropriately after you run `npm run build` to build your changes.
 
 ## Step Five
 
