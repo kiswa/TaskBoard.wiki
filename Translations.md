@@ -6,11 +6,11 @@ For the following steps I assume you have a copy of the TaskBoard repository ava
 
 ## Step One
 
-Copy the file `src/json/en.json` to `src/json/your-language-code.json`. For example, if adding a French translation the new file would be `src/json/fr.json`.
+Copy the files `src/json/en.json` and `src/json/en_api.json` to `src/json/your-language-code.json` and `src/json/your-language-code_api.json`. For example, if adding a French translation the new files would be `src/json/fr.json` and `src/json/fr_api.json`.
 
 ## Step Two
 
-This is the one that takes time. Open your newly copied file and start editing the strings.
+This is the one that takes time. Open your newly copied files and start editing the strings.
 
 Each line of the file has two strings (enclosed in double quotes) separated by a colon and ending with a comma (except the last pair, no comma there) like so: `"stringName": "Display String",`.
 
