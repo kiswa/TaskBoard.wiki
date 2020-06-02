@@ -1,9 +1,5 @@
 # Welcome to the TaskBoard wiki!
 
-## Known Issues
-
- * If the email functionality is not configured, it will slow down requests greatly. Either configure the settings file, or edit the API to not load the email features.
-
 ## Just a few notes:
 
  * All pull requests must be made against the `dev` branch
