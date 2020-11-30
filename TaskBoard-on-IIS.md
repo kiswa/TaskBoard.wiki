@@ -22,14 +22,14 @@ Here is a step-by-step process on how to install and run **TaskBoard** under **I
 ![image](https://cloud.githubusercontent.com/assets/21308710/18249694/c5ed818e-7377-11e6-91e3-5d854cda373a.png)
 
 7. In IIS, go to the **api** folder, open URL Rewrite and click on **Import rules**
-Copy and paste the following rules, taken and amended from the source **.htaccess** file. Be sure that **/TaskBoard/api/api.php** matches the location in your **wwwroot**.
+Copy and paste the following rules, taken and amended from the source **.htaccess** file. Be sure that **/TaskBoard/api/index.php** matches the location in your **wwwroot**.
 ```
 ExpiresActive Off
 RewriteEngine On
 RewriteCond %{REQUEST_URI}::$1 ^(.*?/)(.*)::\2$
-RewriteRule ^taskboard.db$ /TaskBoard/api/api.php [QSA,L]
+RewriteRule ^taskboard.db$ /TaskBoard/api/index.php [QSA,L]
 RewriteCond %{REQUEST_FILENAME} !-f
-RewriteRule ^(.*)$ /TaskBoard/api/api.php [QSA,L]
+RewriteRule ^(.*)$ /TaskBoard/api/index.php [QSA,L]
 ```
 8. In IIS, go to the 2nd **slim** folder in the **vendor** one, open URL Rewrite and click on **Import rules**. Copy and paste the following rules, taken and amended from the source **.htaccess** file. 
 
